@@ -9,7 +9,8 @@ import { PropertyGrid, SearchForm } from "@/components/property";
 import { PropertyTypeCards } from "@/components/property-type-cards";
 import { areaGuides } from "@/lib/areas";
 import { listPublicProperties } from "@/lib/properties";
-import { copy, facebookUrl, isLocale, whatsappUrl } from "@/lib/site";
+import { copy, isLocale, whatsappUrl } from "@/lib/site";
+import { FacebookLink } from "@/components/facebook-link";
 
 const cormorant = localFont({
   src: "../../fonts/cormorant-garamond-hero.woff2",
@@ -111,7 +112,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         <p className="eyebrow"><span />{t.contactNav}</p>
         <div><h2>{t.contactTitle}</h2><p>{t.contactText}</p><div className="actions">
           <a className="button" href={whatsappUrl}>{t.contact} ↗</a>
-          <a className="text-link" href={facebookUrl} target="_blank" rel="noreferrer">{t.facebook} ↗</a>
+          <FacebookLink lang={lang} className="text-link" />
         </div></div>
       </section>
       <p className="shell skyline-credit"><a href="https://commons.wikimedia.org/wiki/File:Johor_Bahru_skyline_at_night.jpg">Johor Bahru at night · Lionel Lim</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · {lang === "zh" ? "裁切与色调调整" : "Cropped and color toned"}</p>

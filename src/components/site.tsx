@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { copy, facebookUrl, whatsappUrl, type Locale } from "@/lib/site";
+import { copy, whatsappUrl, type Locale } from "@/lib/site";
+import { FacebookLink } from "./facebook-link";
 import { SiteNavigation } from "./site-navigation";
 
 export function Header({ lang }: { lang: Locale }) {
@@ -55,7 +56,7 @@ export function Footer({ lang }: { lang: Locale }) {
         <div><Link className="wordmark" href={`/${lang}`}>Property <span>with</span> Iki<span className="brand-dot">.</span></Link><p>{t.location}</p></div>
         <div className="footer-links">
           <a href={whatsappUrl}>{t.contact}</a>
-          <a href={facebookUrl} target="_blank" rel="noreferrer">{t.facebook} ↗</a>
+          <FacebookLink lang={lang} />
         </div>
       </div>
     </footer>

@@ -9,7 +9,7 @@ export const categories = ["residential", "room-rental", "commercial", "industri
 export type Category = (typeof categories)[number];
 
 export const whatsappUrl = "https://wa.me/message/PZMUBCIW7OBUM1";
-export const facebookUrl = "https://www.facebook.com/JBPROPERTY.IKI";
+export const facebookUrl = "https://www.facebook.com/propertywithiki/";
 export const nextsixProfileUrl = "https://nextsix.com/agent/iki-chia/6ab0fdc168250306f89e9862";
 
 // WhatsApp click-to-chat needs a phone number to carry a custom message.

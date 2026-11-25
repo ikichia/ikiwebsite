@@ -32,6 +32,9 @@ a, button, select, input { outline-offset: 4px; }
 .small-button { min-height: 42px; padding: 8px 15px; }
 .text-link { text-decoration: underline; text-underline-offset: 5px; text-decoration-color: #a5804e; font-weight: 700; font-size: .9rem; }
 .text-link:hover { text-decoration-thickness: 2px; }
+.facebook-link { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; max-width: 100%; }
+.facebook-link svg { flex-shrink: 0; color: var(--gold-ink); }
+.facebook-link:hover svg { color: var(--navy); }
 .hero { background: var(--navy); color: var(--ivory); padding: 25px 0 clamp(78px, 8vw, 116px); }
 .hero .eyebrow { color: var(--gold); }
 .hero .language { border-color: #c5a46d80; }
